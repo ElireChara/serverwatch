@@ -4,5 +4,5 @@ services:
     image: serverwatch:latest
     container_name: serverwatch
     ports:
-      - "80:80"
+      - "${WEB_PORT:-8095}:80"
     restart: unless-stopped
