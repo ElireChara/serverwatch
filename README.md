@@ -55,6 +55,8 @@ deploy/                   nginx.conf и скрипт деплоя
 Подробная пошаговая инструкция для новичка — в [DEPLOY.md](DEPLOY.md).
 Коротко:
 
+- **Render (PaaS):** создать Blueprint из `render.yaml` — статика соберётся из
+  GitHub и получит публичный адрес.
 - **Docker:** `docker compose up -d --build` на сервере.
 - **Без Docker:** собрать локально, залить `dist/` в `/var/www/serverwatch`,
   отдать каталог через nginx.
