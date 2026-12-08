@@ -1,0 +1,2 @@
+﻿$ git rm my_first_file.txt && git commit -m "remove my_first_file.txt" && git log --oneline -1
+

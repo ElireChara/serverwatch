@@ -1,0 +1,6 @@
+﻿$ git restore --staged 2.txt && git status --short
+A  3.txt
+ M my_first_file.txt
+?? 2.txt
+?? log/
+

@@ -1,0 +1,5 @@
+﻿$ git add 1.txt && git commit -m "add 1.txt file"
+[master bcdd4fb] add 1.txt file
+ 2 files changed, 1 insertion(+)
+ create mode 100644 1.txt
+

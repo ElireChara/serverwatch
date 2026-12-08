@@ -1,0 +1,2 @@
+﻿$ git mv my_second_file.txt my_first_file.txt && git commit -m "rename second file to first" && git log --oneline -1 && dir
+

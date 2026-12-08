@@ -1,0 +1,5 @@
+﻿$ git log --oneline --graph --decorate
+* 555f33b (HEAD -> master) add .gitignore
+* 8328434 add test row and second file
+* f4a2cc1 add my_first_file.txt
+

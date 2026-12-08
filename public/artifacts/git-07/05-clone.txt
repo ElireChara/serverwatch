@@ -1,0 +1,17 @@
+﻿$ git clone remote.git cloned && dir cloned
+ Volume in drive C is Windows
+ Volume Serial Number is 5E7C-6D20
+
+ Directory of C:\Users\Vladimir\Documents\deepseek-harness\default-workspace\labs\git-work\cloned
+
+08.12.2026  23:38    <DIR>          .
+08.12.2026  23:38    <DIR>          ..
+08.12.2026  23:38                21 .gitignore
+08.12.2026  23:38                27 1.txt
+08.12.2026  23:38                 0 3.txt
+08.12.2026  23:38                13 in_branch.txt
+08.12.2026  23:38                52 my_first_file.txt
+08.12.2026  23:38                16 my_second_file.txt
+               6 File(s)            129 bytes
+               2 Dir(s)  32 993 013 760 bytes free
+

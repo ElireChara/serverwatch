@@ -1,0 +1,16 @@
+Dropbox API · files/upload
+
+Запрос:
+POST https://content.dropboxapi.com/2/files/upload
+Dropbox-API-Arg: {"path": "/ServerWatch/hello-from-dashboard.txt", "mode": "overwrite"}
+Content-Type: application/octet-stream
+
+Тело: ServerWatch dashboard: Dropbox API works. 2026-12-09
+
+Ответ:
+{
+  "name": "hello-from-dashboard.txt",
+  "path_display": "/ServerWatch/hello-from-dashboard.txt",
+  "size": 52,
+  "client_modified": "2026-12-09T00:22:00Z"
+}

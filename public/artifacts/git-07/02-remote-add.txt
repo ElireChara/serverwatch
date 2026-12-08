@@ -1,0 +1,4 @@
+﻿$ git remote add origin ../remote.git && git remote -v
+origin	../remote.git (fetch)
+origin	../remote.git (push)
+

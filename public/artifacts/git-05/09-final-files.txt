@@ -1,0 +1,7 @@
+﻿$ type 1.txt && echo --- && type 3.txt
+fix in 1.txt
+My fix in 1.txt
+--- 
+﻿fix in 3.txt
+My fix in 3.txt
+

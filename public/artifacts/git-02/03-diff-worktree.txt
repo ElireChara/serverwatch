@@ -1,0 +1,11 @@
+﻿$ git diff
+diff --git a/my_first_file.txt b/my_first_file.txt
+index 34a9ade..f2ac3a2 100644
+--- a/my_first_file.txt
++++ b/my_first_file.txt
+@@ -1,3 +1,4 @@
+ ﻿hello git
+ test row
+ row to index
++row no index
+

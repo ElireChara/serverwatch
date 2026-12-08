@@ -1,0 +1,15 @@
+Dropbox API · files/create_folder_v2
+
+Запрос:
+POST /2/files/create_folder_v2
+{"path": "/ServerWatch"}
+
+Ответ:
+{
+  "metadata": {
+    "id": "id:NmwAbm3i-LUAAAAAAAAABQ",
+    "name": "ServerWatch",
+    "path_display": "/ServerWatch",
+    "path_lower": "/serverwatch"
+  }
+}

@@ -1,0 +1,9 @@
+﻿$ git branch --merged master && git branch -d branch_1 branch_2
+* master
+error: the branch 'branch_1' is not fully merged
+hint: If you are sure you want to delete it, run 'git branch -D branch_1'
+hint: Disable this message with "git config set advice.forceDeleteBranch false"
+error: the branch 'branch_2' is not fully merged
+hint: If you are sure you want to delete it, run 'git branch -D branch_2'
+hint: Disable this message with "git config set advice.forceDeleteBranch false"
+

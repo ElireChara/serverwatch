@@ -1,0 +1,6 @@
+﻿$ git add .gitignore && git commit -m "add .gitignore" && git log --oneline -1
+[master 555f33b] add .gitignore
+ 1 file changed, 2 insertions(+)
+ create mode 100644 .gitignore
+555f33b add .gitignore
+

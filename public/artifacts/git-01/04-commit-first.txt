@@ -1,0 +1,6 @@
+﻿$ git commit -m "add my_first_file.txt" && git log --oneline
+[master (root-commit) f4a2cc1] add my_first_file.txt
+ 1 file changed, 1 insertion(+)
+ create mode 100644 my_first_file.txt
+f4a2cc1 add my_first_file.txt
+

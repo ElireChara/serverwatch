@@ -1,0 +1,11 @@
+Dropbox API · users/get_space_usage
+
+Выделено: 2 147 483 648 байт (2 ГБ)
+Занято:   0 байт
+Свободно: 2 ГБ
+
+Ответ API:
+{
+  "allocation": {".tag": "individual", "allocated": 2147483648},
+  "used": 0
+}

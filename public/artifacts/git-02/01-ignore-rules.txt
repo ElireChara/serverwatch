@@ -1,0 +1,7 @@
+﻿$ type .gitignore && git status --short --ignored
+temp/
+log/*.tmp
+?? .gitignore
+?? log/
+!! log/some.tmp
+

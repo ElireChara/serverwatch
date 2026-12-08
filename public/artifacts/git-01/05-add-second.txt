@@ -1,0 +1,4 @@
+﻿$ git add . && git status --short
+M  my_first_file.txt
+A  my_second_file.txt
+

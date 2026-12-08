@@ -1,0 +1,10 @@
+﻿$ git checkout -b new_branch && echo "new row in 1.txt file" >> 1.txt && git commit -am "new row in 1.txt" && git checkout master && git merge new_branch && git branch -d new_branch
+[new_branch 1acd6b9] new row in 1.txt
+ 2 files changed, 2 insertions(+)
+Updating 5cb84fb..1acd6b9
+Fast-forward
+ 1.txt             | 1 +
+ my_first_file.txt | 1 +
+ 2 files changed, 2 insertions(+)
+Deleted branch new_branch (was 1acd6b9).
+

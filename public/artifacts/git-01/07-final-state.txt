@@ -1,0 +1,22 @@
+﻿$ git status && git log --stat
+On branch master
+nothing to commit, working tree clean
+commit 83284343d76b6f26a3e97251e540cfea2a3b9c4c
+Author: Ivanov Petr <ipp@example.com>
+Date:   Tue Dec 8 23:38:37 2026 +0300
+
+    add test row and second file
+
+ my_first_file.txt  | 1 +
+ my_second_file.txt | 1 +
+ 2 files changed, 2 insertions(+)
+
+commit f4a2cc1052fce6263614d479444ed1b1114dfb57
+Author: Ivanov Petr <ipp@example.com>
+Date:   Tue Dec 8 23:38:36 2026 +0300
+
+    add my_first_file.txt
+
+ my_first_file.txt | 1 +
+ 1 file changed, 1 insertion(+)
+

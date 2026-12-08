@@ -1,0 +1,16 @@
+Dropbox API · users/get_current_account
+
+Пользователь: ElireChara
+Email: blengartvova@gmail.com
+Тип аккаунта: basic
+Страна: RU
+Проверено: 2026-12-09
+
+Ответ API:
+{
+  "account_type": {".tag": "basic"},
+  "country": "RU",
+  "email": "blengartvova@gmail.com",
+  "email_verified": true,
+  "name": {"display_name": "ElireChara"}
+}

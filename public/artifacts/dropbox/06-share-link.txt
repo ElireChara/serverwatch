@@ -1,0 +1,12 @@
+Dropbox API · sharing/create_shared_link_with_settings
+
+Запрос:
+POST /2/sharing/create_shared_link_with_settings
+{"path": "/ServerWatch/hello-from-dashboard.txt"}
+
+Ответ:
+{
+  "url": "https://www.dropbox.com/scl/fi/e91g723p9gag8on456t96/hello-from-dashboard.txt?rlkey=lvunj0595o1wpl4jec10l2zy5&dl=0"
+}
+
+Ссылка открывается без авторизации в Dropbox.

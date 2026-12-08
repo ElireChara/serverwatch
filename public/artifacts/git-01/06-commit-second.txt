@@ -1,0 +1,7 @@
+﻿$ git commit -m "add test row and second file" && git log --oneline
+[master 8328434] add test row and second file
+ 2 files changed, 2 insertions(+)
+ create mode 100644 my_second_file.txt
+8328434 add test row and second file
+f4a2cc1 add my_first_file.txt
+

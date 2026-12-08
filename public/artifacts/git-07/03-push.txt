@@ -1,0 +1,5 @@
+﻿$ git push -u origin master
+To ../remote.git
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+

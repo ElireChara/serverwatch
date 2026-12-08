@@ -1,0 +1,14 @@
+﻿$ git add 1.txt 3.txt && git commit -m "resolve merge conflicts" && git status
+[branch_1 0a85d8b] resolve merge conflicts
+On branch branch_1
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	2.txt
+	3_BACKUP_608.txt
+	3_BASE_608.txt
+	3_LOCAL_608.txt
+	3_REMOTE_608.txt
+	log/
+
+nothing added to commit but untracked files present (use "git add" to track)
+

@@ -1,0 +1,13 @@
+﻿$ git log -2
+commit 555f33b47ec13e090d8d5bb5caf5e8c0f4398df9
+Author: Ivanov Petr <ipp@example.com>
+Date:   Tue Dec 8 23:38:37 2026 +0300
+
+    add .gitignore
+
+commit 83284343d76b6f26a3e97251e540cfea2a3b9c4c
+Author: Ivanov Petr <ipp@example.com>
+Date:   Tue Dec 8 23:38:37 2026 +0300
+
+    add test row and second file
+

@@ -1,0 +1,19 @@
+﻿$ git log --reverse -1 --stat -p
+commit 555f33b47ec13e090d8d5bb5caf5e8c0f4398df9
+Author: Ivanov Petr <ipp@example.com>
+Date:   Tue Dec 8 23:38:37 2026 +0300
+
+    add .gitignore
+---
+ .gitignore | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000..f25b299
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1,2 @@
++﻿temp/
++log/*.tmp
+

@@ -1,0 +1,4 @@
+﻿$ git tag -a v0.01 -m "first release" && git tag light-first HEAD~3 && git tag -n
+light-first     add my_first_file.txt
+v0.01           first release
+

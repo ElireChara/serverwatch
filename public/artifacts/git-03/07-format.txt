@@ -1,0 +1,5 @@
+﻿$ git log --pretty=format:"%h | %an | %s"
+555f33b | Ivanov Petr | add .gitignore
+8328434 | Ivanov Petr | add test row and second file
+f4a2cc1 | Ivanov Petr | add my_first_file.txt
+

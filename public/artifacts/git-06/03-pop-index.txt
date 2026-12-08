@@ -1,0 +1,26 @@
+﻿$ git stash pop --index && git status --short && git diff --cached --stat
+On branch work
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   1.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	2.txt
+	3_BACKUP_608.txt
+	3_BASE_608.txt
+	3_LOCAL_608.txt
+	3_REMOTE_608.txt
+	log/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+Dropped refs/stash@{0} (0ecb6953cb3e6282c4cc632999e6f7a6a9f2e774)
+ M 1.txt
+?? 2.txt
+?? 3_BACKUP_608.txt
+?? 3_BASE_608.txt
+?? 3_LOCAL_608.txt
+?? 3_REMOTE_608.txt
+?? log/
+

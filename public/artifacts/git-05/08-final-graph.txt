@@ -1,0 +1,13 @@
+﻿$ git log --graph --oneline --decorate --all -15
+*   0a85d8b (HEAD -> branch_1) resolve merge conflicts
+|\  
+| * 7e30a2b (branch_2) my fix in branch 2
+* | bd8b99f fix in branch 1
+|/  
+* 1acd6b9 (master) new row in 1.txt
+* 5cb84fb add file in branch
+* df13c01 (tag: v0.01) add 1.txt and 3.txt
+* 555f33b add .gitignore
+* 8328434 add test row and second file
+* f4a2cc1 (tag: light-first) add my_first_file.txt
+

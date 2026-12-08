@@ -1,0 +1,3 @@
+﻿$ git init && git branch -M master
+Initialized empty Git repository in C:/Users/Vladimir/Documents/deepseek-harness/default-workspace/labs/git-work/IPP/.git/
+

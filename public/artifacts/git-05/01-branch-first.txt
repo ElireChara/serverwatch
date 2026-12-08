@@ -1,0 +1,6 @@
+﻿$ git branch my_first_branch && git checkout my_first_branch && echo in branch > in_branch.txt && git add in_branch.txt && git commit -m "add file in branch"
+M	my_first_file.txt
+[my_first_branch 5cb84fb] add file in branch
+ 1 file changed, 1 insertion(+)
+ create mode 100644 in_branch.txt
+

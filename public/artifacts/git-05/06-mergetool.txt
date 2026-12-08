@@ -1,0 +1,9 @@
+﻿$ git mergetool --tool=meld 3.txt
+Merging:
+3.txt
+
+Normal merge conflict for '3.txt':
+  {local}: modified file
+  {remote}: modified file
+The merge tool meld is not available as 'meld'
+

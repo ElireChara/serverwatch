@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: serverwatch:latest
+    container_name: serverwatch
+    ports:
+      - "80:80"
+    restart: unless-stopped

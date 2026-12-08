@@ -1,0 +1,10 @@
+﻿$ git add my_first_file.txt && git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   my_first_file.txt
+
+

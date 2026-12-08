@@ -1,0 +1,7 @@
+﻿$ git branch -vv
+  branch_1           0a85d8b resolve merge conflicts
+  branch_2           7e30a2b my fix in branch 2
+* feature-from-stash 1acd6b9 new row in 1.txt
+  master             1acd6b9 new row in 1.txt
+  work               1acd6b9 new row in 1.txt
+

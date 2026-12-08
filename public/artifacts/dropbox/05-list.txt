@@ -1,0 +1,18 @@
+Dropbox API · files/list_folder
+
+Запрос:
+POST /2/files/list_folder
+{"path": "/ServerWatch"}
+
+Ответ:
+{
+  "entries": [
+    {
+      ".tag": "file",
+      "name": "hello-from-dashboard.txt",
+      "path_display": "/ServerWatch/hello-from-dashboard.txt",
+      "size": 52
+    }
+  ],
+  "has_more": false
+}

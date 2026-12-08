@@ -1,0 +1,7 @@
+﻿$ git merge branch_2
+Auto-merging 1.txt
+CONFLICT (content): Merge conflict in 1.txt
+Auto-merging 3.txt
+CONFLICT (content): Merge conflict in 3.txt
+Automatic merge failed; fix conflicts and then commit the result.
+

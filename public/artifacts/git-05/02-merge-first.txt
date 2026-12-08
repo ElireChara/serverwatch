@@ -1,0 +1,12 @@
+﻿$ git checkout master && git merge my_first_branch && git branch -d my_first_branch && git log --oneline --graph -3
+M	my_first_file.txt
+Updating df13c01..5cb84fb
+Fast-forward
+ in_branch.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 in_branch.txt
+Deleted branch my_first_branch (was 5cb84fb).
+* 5cb84fb add file in branch
+* df13c01 add 1.txt and 3.txt
+* 555f33b add .gitignore
+

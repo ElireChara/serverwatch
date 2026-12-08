@@ -1,0 +1,6 @@
+﻿$ git log --oneline --decorate --graph
+* df13c01 (HEAD -> master, tag: v0.01) add 1.txt and 3.txt
+* 555f33b add .gitignore
+* 8328434 add test row and second file
+* f4a2cc1 (tag: light-first) add my_first_file.txt
+

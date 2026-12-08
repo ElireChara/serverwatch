@@ -1,0 +1,4 @@
+﻿$ git status --short
+MM my_first_file.txt
+?? log/
+
