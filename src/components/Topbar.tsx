@@ -1,7 +1,7 @@
-import { Activity, HardDrive } from "lucide-react"
+import { Activity, Cloud, HardDrive } from "lucide-react"
 import { HOST } from "../mockData"
 
-export type Page = "monitor" | "disk"
+export type Page = "monitor" | "dropbox" | "disk"
 
 interface TopbarProps {
   page: Page
@@ -11,6 +11,7 @@ interface TopbarProps {
 export default function Topbar({ page, onPage }: TopbarProps) {
   const tabs: Array<{ id: Page; label: string; icon: typeof Activity }> = [
     { id: "monitor", label: "Мониторинг", icon: Activity },
+    { id: "dropbox", label: "Dropbox", icon: Cloud },
     { id: "disk", label: "Яндекс.Диск", icon: HardDrive },
   ]
 

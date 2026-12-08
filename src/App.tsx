@@ -1,11 +1,14 @@
 import { useEffect, useState } from "react"
 import DiskView from "./components/DiskView"
+import DropboxView from "./components/DropboxView"
 import MonitorView from "./components/MonitorView"
 import Topbar, { type Page } from "./components/Topbar"
 import type { ViewMode } from "./hooks/useHashRoute"
 
 function pageFromHash(): Page {
-  return window.location.hash === "#disk" ? "disk" : "monitor"
+  if (window.location.hash === "#dropbox") return "dropbox"
+  if (window.location.hash === "#disk") return "disk"
+  return "monitor"
 }
 
 export default function App() {
@@ -20,7 +23,7 @@ export default function App() {
 
   const changePage = (next: Page) => {
     setPage(next)
-    window.location.hash = next === "disk" ? "#disk" : ""
+    window.location.hash = next === "monitor" ? "" : `#${next}`
   }
 
   return (
@@ -32,6 +35,7 @@ export default function App() {
           {page === "monitor" && (
             <MonitorView mode={mode} onModeChange={setMode} />
           )}
+          {page === "dropbox" && <DropboxView />}
           {page === "disk" && <DiskView />}
         </div>
       </main>
