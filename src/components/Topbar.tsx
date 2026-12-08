@@ -1,10 +1,22 @@
-import { Activity, Server } from "lucide-react"
+import { Activity, HardDrive } from "lucide-react"
 import { HOST } from "../mockData"
 
-export default function Topbar() {
+export type Page = "monitor" | "disk"
+
+interface TopbarProps {
+  page: Page
+  onPage: (page: Page) => void
+}
+
+export default function Topbar({ page, onPage }: TopbarProps) {
+  const tabs: Array<{ id: Page; label: string; icon: typeof Activity }> = [
+    { id: "monitor", label: "Мониторинг", icon: Activity },
+    { id: "disk", label: "Яндекс.Диск", icon: HardDrive },
+  ]
+
   return (
     <header className="sticky top-0 z-30 border-b border-slate-800/90 bg-slate-950/90 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-[1600px] items-center gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-[1600px] flex-wrap items-center gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
         <div className="flex items-center gap-3">
           <span className="grid size-10 place-items-center rounded-xl bg-indigo-500 text-white shadow-lg shadow-indigo-950/40">
             <Activity size={22} strokeWidth={2.3} />
@@ -19,9 +31,33 @@ export default function Topbar() {
           </span>
         </div>
 
-        <div className="ml-auto flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-200">
+        <nav
+          className="order-3 flex w-full items-center gap-1 rounded-xl border border-slate-800 bg-slate-900/70 p-1 sm:order-none sm:ml-2 sm:w-auto"
+          aria-label="Разделы"
+        >
+          {tabs.map((tab) => {
+            const Icon = tab.icon
+            const active = page === tab.id
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => onPage(tab.id)}
+                className={`flex items-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+                  active
+                    ? "bg-indigo-500/10 text-indigo-300"
+                    : "text-slate-400 hover:bg-slate-800 hover:text-slate-200"
+                }`}
+              >
+                <Icon size={15} />
+                {tab.label}
+              </button>
+            )
+          })}
+        </nav>
+
+        <div className="ml-auto hidden items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-200 sm:flex">
           <span className="size-2 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.7)]" />
-          <Server size={13} className="text-slate-500" />
           <span className="font-mono">{HOST.hostname}</span>
           <span className="hidden text-slate-500 md:inline">({HOST.os})</span>
         </div>
