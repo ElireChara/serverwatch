@@ -1,0 +1,4 @@
+$ wpcli core install --url=http://localhost:8091 --title=ServerWatch --admin_user=admin --admin_password=Admin-2026-Labs --admin_email=admin@example.com --skip-email
+Warning: Unable to create directory wp-content/uploads/2026/12. Is its parent directory writable by the server?
+Success: WordPress installed successfully.
+

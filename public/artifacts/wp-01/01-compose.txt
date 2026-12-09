@@ -1,0 +1,16 @@
+$ docker compose up -d
+ Network wp_default  Creating
+ Network wp_default  Created
+ Volume wp_db_data  Creating
+ Volume wp_db_data  Created
+ Volume wp_wp_data  Creating
+ Volume wp_wp_data  Created
+ Container wp-db  Creating
+ Container wp-db  Created
+ Container wp  Creating
+ Container wp  Created
+ Container wp-db  Starting
+ Container wp-db  Started
+ Container wp  Starting
+ Container wp  Started
+

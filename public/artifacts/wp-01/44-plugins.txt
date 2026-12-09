@@ -1,0 +1,7 @@
+$ wpcli plugin list --fields=name,status,version
+name	status	version
+akismet	inactive	5.7.2
+contact-form-7	active	6.2.6
+hello	inactive	1.7.2
+shortcodes-ultimate	active	7.9.3
+

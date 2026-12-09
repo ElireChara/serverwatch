@@ -1,0 +1,28 @@
+$ python3 /home/labstudent/wp-check.py
+Содержимое WordPress (данные из MySQL, UTF-8)
+
+Страницы:
+  ID=2  Sample Page  parent=0
+  ID=4  О нас  parent=0
+  ID=5  Портфолио  parent=0
+  ID=6  Мои достижения  parent=5
+  ID=8  Контакты  parent=0
+
+Записи:
+  ID=1  Hello world!
+  ID=15  Новость 1
+  ID=16  Статья 1
+  ID=17  Новость 2
+  ID=18  Статья 2
+  ID=19  Новость 3
+  ID=20  Статья 3
+
+Рубрики:
+  term_id=1  Uncategorized  записей=1
+  term_id=3  Новости  записей=3
+  term_id=4  Статьи  записей=3
+
+Плагины:
+  a:0:{}
+
+

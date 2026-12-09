@@ -1,0 +1,10 @@
+$ wpcli post list --post_type=post --fields=ID,post_title,post_status
+ID	post_title	post_status
+20	Статья 3	publish
+19	Новость 3	publish
+18	Статья 2	publish
+17	Новость 2	publish
+16	Статья 1	publish
+15	Новость 1	publish
+1	Hello world!	publish
+

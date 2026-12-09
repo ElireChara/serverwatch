@@ -1,0 +1,12 @@
+$ bash -c curl -s http://localhost:8091 | head -c 600
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name='robots' content='max-image-preview:large' />
+<title>ServerWatch</title>
+<link rel="alternate" type="application/rss+xml" title="ServerWatch &raquo; Feed" href="http://localhost:8091/?feed=rss2" />
+<link rel="alternate" type="application/rss+xml" title="ServerWatch &raquo; Comments Feed" href="http://localhost:8091/?feed=comments-rss2" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrins

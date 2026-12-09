@@ -1,0 +1,6 @@
+$ wpcli widget list sidebar-1 --fields=id,title
+Warning: Field not found in any item: title.
+id	title
+text-2	
+text-3	
+

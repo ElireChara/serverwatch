@@ -1,0 +1,9 @@
+$ wpcli post list --post_type=page --fields=ID,post_title,post_parent,post_status
+ID	post_title	post_parent	post_status
+8	Контакты	0	publish
+6	Мои достижения	5	publish
+5	Портфолио	0	publish
+4	О нас	0	publish
+3	Privacy Policy	0	draft
+2	Sample Page	0	publish
+

@@ -1,0 +1,4 @@
+$ wpcli config set FS_METHOD direct --raw
+Error: Could not process the 'wp-config.php' transformation.
+Reason: wp-config.php is not writable.
+

@@ -1,0 +1,7 @@
+$ wpcli theme list --fields=name,status
+name	status
+ipsum	inactive
+twentytwentyfive	inactive
+twentytwentyfour	active
+twentytwentythree	inactive
+

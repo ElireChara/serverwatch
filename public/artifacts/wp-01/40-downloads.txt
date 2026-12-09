@@ -1,0 +1,3 @@
+-rw-rw-r-- 1 labstudent labstudent 406K Dec  9 07:15 /tmp/cf7.zip
+-rw-rw-r-- 1 labstudent labstudent 3.6M Dec  9 07:15 /tmp/su.zip
+-rw-rw-r-- 1 labstudent labstudent 2.7M Dec  9 07:15 /tmp/t21.zip

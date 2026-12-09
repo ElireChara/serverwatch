@@ -1,0 +1,8 @@
+$ wpcli plugin install shortcodes-ultimate --activate
+Installing Shortcodes Ultimate – Content Elements (7.9.3)
+Downloading installation package from https://downloads.wordpress.org/plugin/shortcodes-ultimate.7.9.3.zip...
+Unpacking the package...
+Warning: Could not create directory. "/var/www/html/wp-content/upgrade"
+Warning: The 'shortcodes-ultimate' plugin could not be found.
+Error: No plugins installed.
+

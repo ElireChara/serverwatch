@@ -1,0 +1,7 @@
+$ wpcli menu item list 5 --fields=db_id,title,menu_item_parent
+db_id	title	menu_item_parent
+25	О нас	0
+26	Портфолио	0
+27	Мои достижения	3
+28	Контакты	0
+

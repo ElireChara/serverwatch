@@ -1,0 +1,4 @@
+$ docker ps --filter name=wp --format {{.Names}} {{.Status}} {{.Ports}}
+wp Up 15 seconds 0.0.0.0:8091->80/tcp, [::]:8091->80/tcp
+wp-db Up 16 seconds 3306/tcp, 33060/tcp
+

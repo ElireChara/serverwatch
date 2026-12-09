@@ -1,0 +1,16 @@
+$ docker exec wp ls /var/www/html/wp-content/plugins /var/www/html/wp-content/themes
+/var/www/html/wp-content/plugins:
+akismet
+contact-form-7
+hello.php
+index.php
+shortcodes-ultimate
+
+/var/www/html/wp-content/themes:
+index.php
+ipsum
+twentytwentyfive
+twentytwentyfour
+twentytwentyone
+twentytwentythree
+

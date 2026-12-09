@@ -1,0 +1,8 @@
+$ wpcli plugin install contact-form-7 --activate
+Installing Contact Form 7 (6.2.6)
+Downloading installation package from https://downloads.wordpress.org/plugin/contact-form-7.6.2.6.zip...
+Unpacking the package...
+Warning: Could not create directory. "/var/www/html/wp-content/upgrade"
+Warning: The 'contact-form-7' plugin could not be found.
+Error: No plugins installed.
+

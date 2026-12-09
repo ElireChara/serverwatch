@@ -1,0 +1,6 @@
+$ wpcli theme install twentytwentyfour --activate
+Activating 'twentytwentyfour'...
+Warning: twentytwentyfour: Theme already installed.
+Success: Switched to 'Twenty Twenty-Four' theme.
+Success: Theme already installed.
+

@@ -1,0 +1,4 @@
+$ wpcli post list --post_type=wpcf7_contact_form --fields=ID,post_title
+ID	post_title
+21	Регистрация
+

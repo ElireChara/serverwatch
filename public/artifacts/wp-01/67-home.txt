@@ -1,0 +1,12 @@
+$ bash -c curl -s http://localhost:8091 | grep -Eo 'menu-item[^"]*|<title>[^<]*' | head -10
+<title>ServerWatch
+menu-item-25
+menu-item menu-item-type-post_type menu-item-object-page menu-item-25
+menu-item-26
+menu-item menu-item-type-post_type menu-item-object-page menu-item-26
+menu-item-28
+menu-item menu-item-type-post_type menu-item-object-page menu-item-28
+menu-item-30
+menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-30
+menu-item-33
+

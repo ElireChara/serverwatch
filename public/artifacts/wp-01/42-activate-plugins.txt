@@ -1,0 +1,5 @@
+$ wpcli plugin activate contact-form-7 shortcodes-ultimate
+Plugin 'contact-form-7' activated.
+Plugin 'shortcodes-ultimate' activated.
+Success: Activated 2 of 2 plugins.
+

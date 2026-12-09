@@ -1,0 +1,4 @@
+$ wpcli sidebar list --fields=id,name
+id	name
+wp_inactive_widgets	Inactive Widgets
+

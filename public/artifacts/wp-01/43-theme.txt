@@ -1,0 +1,2 @@
+$ wpcli theme activate twentytwentyone
+
