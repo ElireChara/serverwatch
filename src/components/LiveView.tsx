@@ -13,6 +13,25 @@ import { liveChartData, liveMetrics, liveSparkline } from "../mockData"
 import ChartTooltip from "./ChartTooltip"
 import { EmptyState, LoadingState, useMockLoading } from "./ViewStates"
 
+interface RealMetrics {
+  cpu: number
+  memUsed: number
+  memTotal: number
+  diskUsed: number
+  diskTotal: number
+  load: [number, number, number]
+  netIn: number
+  netOut: number
+  uptimeSec: number
+}
+
+function formatUptime(seconds: number) {
+  const days = Math.floor(seconds / 86400)
+  const hours = Math.floor((seconds % 86400) / 3600)
+  const minutes = Math.floor((seconds % 3600) / 60)
+  return `${days}d ${hours}h ${minutes}m`
+}
+
 function Card({
   label,
   index,
@@ -42,7 +61,9 @@ export default function LiveView() {
   const [tick, setTick] = useState(0)
   const [numbersUpdating, setNumbersUpdating] = useState(false)
   const [interval, setIntervalValue] = useState("1 час")
+  const [real, setReal] = useState<RealMetrics | null>(null)
   const loading = useMockLoading("live")
+
   useEffect(() => {
     let settleTimer = 0
     const timer = window.setInterval(() => {
@@ -56,11 +77,58 @@ export default function LiveView() {
     }
   }, [])
 
+  useEffect(() => {
+    const host = window.location.hostname
+    if (host !== "127.0.0.1" && host !== "localhost") return
+    let alive = true
+    const load = async () => {
+      try {
+        const response = await fetch("http://127.0.0.1:8096/metrics", {
+          cache: "no-store",
+        })
+        if (!response.ok) return
+        const data = (await response.json()) as RealMetrics
+        if (alive) setReal(data)
+      } catch {
+        return
+      }
+    }
+    load()
+    const timer = window.setInterval(load, 5000)
+    return () => {
+      alive = false
+      window.clearInterval(timer)
+    }
+  }, [])
+
   const current =
     liveSparkline[(liveSparkline.length - 1 + tick) % liveSparkline.length]
       ?.cpu ?? 0
+  const cpuValue = real ? real.cpu : current
   const cpuColor =
-    current < 50 ? "#22c55e" : current < 80 ? "#eab308" : "#ef4444"
+    cpuValue < 50 ? "#22c55e" : cpuValue < 80 ? "#eab308" : "#ef4444"
+
+  const ramPercent = real
+    ? (real.memUsed / real.memTotal) * 100
+    : liveMetrics.ram + (tick % 3) * 0.2
+  const ramLabel = real
+    ? `${(real.memUsed / 1024 ** 3).toFixed(1)} / ${(real.memTotal / 1024 ** 3).toFixed(0)} GB`
+    : "6.2 / 16 GB"
+
+  const diskPercent = real
+    ? (real.diskUsed / real.diskTotal) * 100
+    : liveMetrics.disk
+  const diskLabel = real
+    ? `${(real.diskUsed / 1024 ** 3).toFixed(0)} / ${(real.diskTotal / 1024 ** 3).toFixed(0)} GB`
+    : "120 / 256 GB"
+
+  const load = real ? real.load : liveMetrics.load
+  const netIn = real ? (real.netIn / 1024 / 1024).toFixed(1) : liveMetrics.netIn
+  const netOut = real
+    ? String(Math.round(real.netOut / 1024))
+    : String(liveMetrics.netOut)
+  const uptime = real ? formatUptime(real.uptimeSec) : liveMetrics.uptime
+
   const displayedChart = useMemo(() => {
     const count = interval === "5 мин" ? 5 : interval === "15 мин" ? 15 : 60
     return liveChartData.slice(-count)
@@ -76,7 +144,7 @@ export default function LiveView() {
         <p className="eyebrow">Текущее состояние</p>
         <div className="hidden items-center gap-2 text-xs text-slate-500 sm:flex">
           <span className="size-1.5 animate-pulse rounded-full bg-emerald-400" />
-          Обновлено только что
+          {real ? "живые метрики виртуальной машины" : "демонстрационные данные"}
         </div>
       </div>
 
@@ -91,7 +159,7 @@ export default function LiveView() {
               <div
                 className={`${numberClass} font-mono text-3xl font-semibold text-slate-100`}
               >
-                {current}%
+                {real ? cpuValue.toFixed(1) : cpuValue}%
               </div>
               <div className="mt-3 h-9">
                 <ResponsiveContainer width="100%" height="100%">
@@ -123,23 +191,23 @@ export default function LiveView() {
               <div
                 className={`${numberClass} font-mono text-3xl font-semibold text-slate-100`}
               >
-                {(liveMetrics.ram + (tick % 3) * 0.2).toFixed(1)}%
+                {ramPercent.toFixed(1)}%
               </div>
-              <p className="mt-3 text-xs text-slate-500">6.2 / 16 GB</p>
+              <p className="mt-3 text-xs text-slate-500">{ramLabel}</p>
             </Card>
             <Card label="Диск" index={2}>
               <div
                 className={`${numberClass} font-mono text-3xl font-semibold text-slate-100`}
               >
-                {liveMetrics.disk}%
+                {diskPercent.toFixed(1)}%
               </div>
-              <p className="mt-3 text-xs text-slate-500">120 / 256 GB</p>
+              <p className="mt-3 text-xs text-slate-500">{diskLabel}</p>
             </Card>
             <Card label="Load average" index={3}>
               <div
                 className={`${numberClass} whitespace-nowrap font-mono text-lg font-semibold text-slate-100`}
               >
-                {liveMetrics.load.join(" / ")}
+                {load.join(" / ")}
               </div>
               <div className="mt-3 grid grid-cols-3 text-[10px] text-slate-500">
                 <span>1m</span>
@@ -153,11 +221,11 @@ export default function LiveView() {
               >
                 <div className="flex items-center gap-2 text-cyan-300">
                   <ArrowDown size={14} />
-                  {liveMetrics.netIn} MB/s
+                  {netIn} MB/s
                 </div>
                 <div className="flex items-center gap-2 text-indigo-300">
                   <ArrowUp size={14} />
-                  {liveMetrics.netOut} KB/s
+                  {netOut} KB/s
                 </div>
               </div>
             </Card>
@@ -165,7 +233,7 @@ export default function LiveView() {
               <div
                 className={`${numberClass} font-mono text-lg font-semibold text-slate-100`}
               >
-                {liveMetrics.uptime}
+                {uptime}
               </div>
               <div className="mt-3 flex items-center gap-2 text-xs font-medium text-emerald-400">
                 <span className="size-2 rounded-full bg-emerald-400" /> online
