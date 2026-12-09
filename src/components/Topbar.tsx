@@ -1,7 +1,7 @@
-import { Activity, Cloud, HardDrive } from "lucide-react"
+import { Activity, Cloud, FlaskConical, HardDrive } from "lucide-react"
 import { HOST } from "../mockData"
 
-export type Page = "monitor" | "dropbox" | "disk"
+export type Page = "monitor" | "dropbox" | "disk" | "labs"
 
 interface TopbarProps {
   page: Page
@@ -13,6 +13,7 @@ export default function Topbar({ page, onPage }: TopbarProps) {
     { id: "monitor", label: "Мониторинг", icon: Activity },
     { id: "dropbox", label: "Dropbox", icon: Cloud },
     { id: "disk", label: "Яндекс.Диск", icon: HardDrive },
+    { id: "labs", label: "Лабораторные", icon: FlaskConical },
   ]
 
   return (
@@ -33,7 +34,7 @@ export default function Topbar({ page, onPage }: TopbarProps) {
         </div>
 
         <nav
-          className="order-3 flex w-full items-center gap-1 rounded-xl border border-slate-800 bg-slate-900/70 p-1 sm:order-none sm:ml-2 sm:w-auto"
+          className="order-3 flex w-full flex-wrap items-center gap-1 rounded-xl border border-slate-800 bg-slate-900/70 p-1 sm:order-none sm:ml-2 sm:w-auto"
           aria-label="Разделы"
         >
           {tabs.map((tab) => {
@@ -44,20 +45,20 @@ export default function Topbar({ page, onPage }: TopbarProps) {
                 key={tab.id}
                 type="button"
                 onClick={() => onPage(tab.id)}
-                className={`flex items-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+                className={`flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] font-medium transition-colors ${
                   active
                     ? "bg-indigo-500/10 text-indigo-300"
                     : "text-slate-400 hover:bg-slate-800 hover:text-slate-200"
                 }`}
               >
-                <Icon size={15} />
+                <Icon size={14} />
                 {tab.label}
               </button>
             )
           })}
         </nav>
 
-        <div className="ml-auto hidden items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-200 sm:flex">
+        <div className="ml-auto hidden items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-200 lg:flex">
           <span className="size-2 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.7)]" />
           <span className="font-mono">{HOST.hostname}</span>
           <span className="hidden text-slate-500 md:inline">({HOST.os})</span>
