@@ -1,0 +1,8 @@
+﻿$ vboxmanage snapshot PR1-VirtualBox take Clean --description VM without OS, base configuration
+0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...100%
+Snapshot taken. UUID: 1235ae98-9772-41fc-b253-e35fae918cd9
+
+$ vboxmanage snapshot PR1-VirtualBox list --details
+   Name: Clean (UUID: 1235ae98-9772-41fc-b253-e35fae918cd9) *
+   Description: VM without OS, base configuration
+

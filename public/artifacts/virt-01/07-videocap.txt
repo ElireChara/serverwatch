@@ -1,0 +1,12 @@
+﻿$ vboxmanage recording
+Waiting for VM "PR1-VirtualBox" to power on...
+VM "PR1-VirtualBox" has been successfully started.
+Recording enabled. Use 'start' to start recording.
+Recording started (detacted).
+
+FullName                                              Length
+--------                                              ------
+D:\vms\pr1\PR1-VirtualBox\PR1-VirtualBox-screen0.webm  51962
+
+
+

@@ -1,0 +1,7 @@
+﻿$ vboxmanage createvm --name PR1-VirtualBox --basefolder D:\vms\pr1 --ostype Ubuntu_64 --register
+Virtual machine 'PR1-VirtualBox' is created and registered.
+UUID: d2861cd2-9815-4916-800f-e30d3edc9b61
+Settings file: 'D:\vms\pr1\PR1-VirtualBox\PR1-VirtualBox.vbox'
+
+$ vboxmanage modifyvm PR1-VirtualBox --memory 2048 --cpus 2 --vram 32 --graphicscontroller vmsvga --nic1 none
+

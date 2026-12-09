@@ -1,0 +1,13 @@
+﻿$ vboxmanage list vms
+"ubuntu-labs" {e71d5dfc-b96e-45a6-b246-edf61431efc3}
+"PR1-VirtualBox" {d2861cd2-9815-4916-800f-e30d3edc9b61}
+"PR1-Clone" {37802b76-2f2c-4534-815b-6dca4d3af229}
+
+$ vboxmanage snapshot PR1-VirtualBox list
+   Name: Clean (UUID: 1235ae98-9772-41fc-b253-e35fae918cd9) *
+   Description: VM without OS, base configuration
+
+$ vboxmanage snapshot PR1-Clone list
+   Name: Clean (UUID: 1235ae98-9772-41fc-b253-e35fae918cd9) *
+   Description: VM without OS, base configuration
+

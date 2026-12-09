@@ -1,0 +1,9 @@
+﻿$ vboxmanage clonevm PR1-VirtualBox --name PR1-Clone --basefolder D:\vms\pr1 --register --mode all
+0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...100%
+Machine has been successfully cloned as "PR1-Clone"
+
+$ vboxmanage list vms
+"ubuntu-labs" {e71d5dfc-b96e-45a6-b246-edf61431efc3}
+"PR1-VirtualBox" {d2861cd2-9815-4916-800f-e30d3edc9b61}
+"PR1-Clone" {37802b76-2f2c-4534-815b-6dca4d3af229}
+

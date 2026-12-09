@@ -1,0 +1,5 @@
+﻿$ vboxmanage guestproperty get ubuntu-labs /VirtualBox/GuestAdd/Version
+Value: 7.2.6
+
+True
+

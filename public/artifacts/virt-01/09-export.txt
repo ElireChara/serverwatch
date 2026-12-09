@@ -1,0 +1,11 @@
+﻿$ vboxmanage export PR1-VirtualBox --output D:\vms\pr1\PR1-VirtualBox.ova
+0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...100%
+Successfully exported 1 machine(s).
+
+
+Name               Length
+----               ------
+PR1-VirtualBox.ova 144896
+
+
+
