@@ -1,0 +1,6 @@
+$ docker exec mongo-lab mongo --quiet /tmp/mongo-crud.js
+all: [{"_id":{"$oid":"6b18fa8406933cc046b7df91"},"name":"Game of Thrones","year":2012},{"_id":{"$oid":"6b18fa8406933cc046b7df92"},"name":"House of Cards","year":2013},{"_id":{"$oid":"6b18fa8406933cc046b7df93"},"name":"Suits","year":2011}]
+2013: [{"_id":{"$oid":"6b18fa8406933cc046b7df92"},"name":"House of Cards","year":2013}]
+after update: [{"_id":{"$oid":"6b18fa8406933cc046b7df93"},"name":"Suits","year":2010}]
+after delete: [{"_id":{"$oid":"6b18fa8406933cc046b7df92"},"name":"House of Cards","year":2013},{"_id":{"$oid":"6b18fa8406933cc046b7df93"},"name":"Suits","year":2010}]
+

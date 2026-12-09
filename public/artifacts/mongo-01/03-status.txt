@@ -1,0 +1,9 @@
+$ docker exec mongo-lab mongo --quiet --eval 'db.runCommand({connectionStatus:1})'
+{
+	"authInfo" : {
+		"authenticatedUsers" : [ ],
+		"authenticatedUserRoles" : [ ]
+	},
+	"ok" : 1
+}
+

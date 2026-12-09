@@ -1,0 +1,2 @@
+$ echo 'Lab-Student-2026' | sudo -S apt-get install -y -qq python3-pymongo 2>&1 | tail -2
+[sudo] password for labstudent: 

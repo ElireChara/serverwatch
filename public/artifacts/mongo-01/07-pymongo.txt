@@ -1,0 +1,7 @@
+$ python3 /home/labstudent/labs/mongo_app.py
+inserted id: 6b18fa865b5082c6993cf8ea
+found: {'_id': ObjectId('6b18fa865b5082c6993cf8ea'), 'name': 'FRIENDS', 'year': 1994}
+after update: {'_id': ObjectId('6b18fa865b5082c6993cf8ea'), 'name': 'F.R.I.E.N.D.S', 'year': 1994}
+after delete: None
+total documents: 0
+

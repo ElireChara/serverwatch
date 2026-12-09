@@ -1,0 +1,5 @@
+$ docker exec mongo-lab mongo --version | head -3
+MongoDB shell version v4.4.30
+Build Info: {
+    "version": "4.4.30",
+

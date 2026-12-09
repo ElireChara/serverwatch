@@ -1,0 +1,3 @@
+$ docker exec mongo-lab mongo --quiet --eval 'db.getSiblingDB("SeriesDB").getCollectionNames()'
+[ "series" ]
+
