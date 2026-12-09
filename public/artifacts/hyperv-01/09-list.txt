@@ -1,0 +1,9 @@
+﻿### All VMs
+
+Name       State Generation ProcessorCount MemoryStartup
+----       ----- ---------- -------------- -------------
+PR1-HyperV   Off          1              2    2147483648
+
+
+
+

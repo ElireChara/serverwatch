@@ -1,0 +1,9 @@
+﻿### Create VM
+
+Name       State CPUUsage(%) MemoryAssigned(M) Uptime   Status             Version
+----       ----- ----------- ----------------- ------   ------             -------
+PR1-HyperV Off   0           0                 00:00:00 Работает нормально 9.0    
+
+
+
+

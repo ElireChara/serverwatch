@@ -1,0 +1,10 @@
+﻿### Virtual switches
+
+Name           SwitchType NetAdapterInterfaceDescription
+----           ---------- ------------------------------
+Default Switch   Internal                               
+LabSwitch        Internal                               
+
+
+
+

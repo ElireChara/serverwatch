@@ -1,0 +1,13 @@
+﻿### Configure CPU and memory
+
+
+Name           : PR1-HyperV
+Generation     : 1
+ProcessorCount : 2
+MemoryStartup  : 2147483648
+State          : Off
+
+
+
+
+

@@ -1,0 +1,12 @@
+﻿### Hyper-V host info
+
+
+Name                  : DESKTOP-MUU3DTA
+VirtualMachinePath    : C:\ProgramData\Microsoft\Windows\Hyper-V
+LogicalProcessorCount : 12
+MemoryCapacity        : 16312729600
+
+
+
+
+
