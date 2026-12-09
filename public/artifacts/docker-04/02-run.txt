@@ -1,0 +1,3 @@
+$ docker run -d --name nodeapp -p 8084:3000 my-nodejs-app
+6b56de35e384c45497b56ebe28e56e9f6fd5be68386b00da48db78ada9083df8
+

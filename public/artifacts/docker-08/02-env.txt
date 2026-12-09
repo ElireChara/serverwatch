@@ -1,0 +1,2 @@
+$ docker run --rm --link redis-server:redis alpine env | grep -i redis
+

@@ -1,0 +1,3 @@
+$ docker run -d --name web03 -p 8083:80 my-nginx-image:latest
+ed072b68ff99b08ed121c1467bdd684c4357dfa2454b1c811c1593bfc9e709c8
+

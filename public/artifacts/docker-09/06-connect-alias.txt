@@ -1,0 +1,2 @@
+$ docker network connect --alias db frontend-network redis-net
+

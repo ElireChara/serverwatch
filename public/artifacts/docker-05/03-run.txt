@@ -1,0 +1,3 @@
+$ docker run -d --name onbuild-app -p 8086:3000 serverwatch/onbuild-app:latest
+decd58a694c2e895810e2a2b6b7abe9d3a1562ac7c5f1628c4128d46bc2d31b6
+

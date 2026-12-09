@@ -1,0 +1,4 @@
+$ docker ps --filter name=redis1
+CONTAINER ID   IMAGE     COMMAND                  CREATED                  STATUS                  PORTS      NAMES
+d6a0d58153a3   redis     "docker-entrypoint.s…"   Less than a second ago   Up Less than a second   6379/tcp   redis1
+

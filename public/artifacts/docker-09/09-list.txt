@@ -1,0 +1,9 @@
+$ docker network ls
+NETWORK ID     NAME                  DRIVER    SCOPE
+cf6fd77ec5c5   backend-network       bridge    local
+9bddeaaec0fd   bridge                bridge    local
+24c8f0e78725   frontend-network      bridge    local
+c72c9cc248a8   host                  host      local
+5a3e988aea70   none                  null      local
+ec8e9bf0151c   serverwatch_default   bridge    local
+

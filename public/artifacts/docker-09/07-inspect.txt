@@ -1,0 +1,3 @@
+$ docker network inspect frontend-network --format '{{json .Containers}}'
+{"35cb9901a30653c0e406837627d3d7c7f2a8f1c8a654702a3a819a2ee6bfeef9":{"Name":"redis-net","EndpointID":"9eaf0403b5de3ada63cde00f7c364193cdfbbbef880897e23c88cbc0ee59f657","MacAddress":"02:00:51:0d:fe:f5","IPv4Address":"172.21.0.2/16","IPv6Address":""}}
+

@@ -1,0 +1,8 @@
+$ docker run --rm --link redis-server:redis alpine ping -c 1 redis
+PING redis (172.17.0.10): 56 data bytes
+64 bytes from 172.17.0.10: seq=0 ttl=64 time=0.120 ms
+
+--- redis ping statistics ---
+1 packets transmitted, 1 packets received, 0% packet loss
+round-trip min/avg/max = 0.120/0.120/0.120 ms
+

@@ -1,0 +1,5 @@
+$ docker images webserver-image:v1
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+webserver-image:v1   422f9c895652        102MB         28.8MB        
+

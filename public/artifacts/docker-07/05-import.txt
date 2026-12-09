@@ -1,0 +1,6 @@
+$ docker import /home/labstudent/labs/dataContainer.tar serverwatch/data-container:imported && docker images serverwatch/data-container:imported
+sha256:973ccae6ae07cab1656b0db62e43ffb3b182a8af31b3d8ac3ee6afe72b07f2cb
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+IMAGE                                 ID             DISK USAGE   CONTENT SIZE   EXTRA
+serverwatch/data-container:imported   973ccae6ae07        6.9MB          2.3MB        
+

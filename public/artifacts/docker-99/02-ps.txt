@@ -1,0 +1,16 @@
+$ docker ps -a --format 'table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}'
+NAMES           IMAGE                            STATUS                 PORTS
+r1              redis                            Up 1 second            6379/tcp
+redis-net       redis                            Up 2 seconds           6379/tcp
+redis-server    redis                            Up 4 seconds           6379/tcp
+dataContainer   busybox                          Created                
+onbuild-app     serverwatch/onbuild-app:latest   Up 11 seconds          0.0.0.0:8086->3000/tcp, [::]:8086->3000/tcp
+nodeapp-prod    my-nodejs-app                    Up 14 seconds          0.0.0.0:8085->3000/tcp, [::]:8085->3000/tcp
+nodeapp         my-nodejs-app                    Up 18 seconds          0.0.0.0:8084->3000/tcp, [::]:8084->3000/tcp
+web03           my-nginx-image:latest            Up 20 seconds          443/tcp, 0.0.0.0:8083->80/tcp, [::]:8083->80/tcp
+web02           webserver-image:v1               Up 23 seconds          0.0.0.0:8082->80/tcp, [::]:8082->80/tcp
+redisMapped     redis                            Up 25 seconds          6379/tcp
+redisHostPort   redis                            Up 25 seconds          0.0.0.0:6379->6379/tcp, [::]:6379->6379/tcp
+redis1          redis                            Up 25 seconds          6379/tcp
+serverwatch     serverwatch:latest               Up 4 hours (healthy)   0.0.0.0:8095->80/tcp, [::]:8095->80/tcp
+

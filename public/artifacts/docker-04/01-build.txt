@@ -1,0 +1,32 @@
+$ docker build -t my-nodejs-app .
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  4.096kB
+Step 1/8 : FROM node:10-alpine
+ ---> dc98dac24efd
+Step 2/8 : RUN mkdir -p /src/app
+ ---> Using cache
+ ---> 7caac2240f35
+Step 3/8 : WORKDIR /src/app
+ ---> Using cache
+ ---> 354e65482339
+Step 4/8 : COPY package.json /src/app/package.json
+ ---> Using cache
+ ---> 6bf77af4b0b6
+Step 5/8 : RUN npm install
+ ---> Using cache
+ ---> efc72abfde54
+Step 6/8 : COPY . /src/app
+ ---> Using cache
+ ---> 526fff52ccef
+Step 7/8 : EXPOSE 3000
+ ---> Using cache
+ ---> 867db1a9008d
+Step 8/8 : CMD ["npm", "start"]
+ ---> Using cache
+ ---> ed34b9b1524f
+Successfully built ed34b9b1524f
+Successfully tagged my-nodejs-app:latest
+

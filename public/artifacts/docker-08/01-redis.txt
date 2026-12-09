@@ -1,0 +1,3 @@
+$ docker run -d --name redis-server redis
+f538022fdedc5209e38f2d37bf4942fe346988875b3fc6669af4d28c5b43b81f
+

@@ -1,0 +1,3 @@
+$ docker images password --format '{{.Repository}}:{{.Tag}} {{.Size}}'
+password:latest 118MB
+

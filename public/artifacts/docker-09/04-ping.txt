@@ -1,0 +1,8 @@
+$ docker run --rm --net=backend-network alpine ping -c 1 redis-net
+PING redis-net (172.20.0.2): 56 data bytes
+64 bytes from 172.20.0.2: seq=0 ttl=64 time=0.082 ms
+
+--- redis-net ping statistics ---
+1 packets transmitted, 1 packets received, 0% packet loss
+round-trip min/avg/max = 0.082/0.082/0.082 ms
+

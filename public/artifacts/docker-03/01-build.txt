@@ -1,0 +1,21 @@
+$ docker build -t my-nginx-image:latest .
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  3.072kB
+Step 1/4 : FROM nginx:1.11-alpine
+ ---> 5aadb68304a3
+Step 2/4 : COPY index.html /usr/share/nginx/html/index.html
+ ---> 6d5ffaaa0924
+Step 3/4 : EXPOSE 80
+ ---> Running in e264d771c3a8
+ ---> Removed intermediate container e264d771c3a8
+ ---> 046295b77cf0
+Step 4/4 : CMD ["nginx", "-g", "daemon off;"]
+ ---> Running in 95c3b5246dd8
+ ---> Removed intermediate container 95c3b5246dd8
+ ---> 6e7bc3c93a2c
+Successfully built 6e7bc3c93a2c
+Successfully tagged my-nginx-image:latest
+

@@ -1,0 +1,3 @@
+$ docker export dataContainer > /home/labstudent/labs/dataContainer.tar && ls -lh /home/labstudent/labs/dataContainer.tar
+-rw-rw-r-- 1 labstudent labstudent 4.5M Dec  9 03:20 /home/labstudent/labs/dataContainer.tar
+

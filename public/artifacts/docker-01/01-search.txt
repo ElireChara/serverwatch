@@ -1,0 +1,8 @@
+$ docker search redis --limit 5
+NAME                       DESCRIPTION                                     STARS     OFFICIAL
+mcp/redis                  Access to Redis database operations.            14        
+redis                      Redis is the world’s fastest data platform f…   13641     [OK]
+redis/redis-stack-server   redis-stack-server installs a Redis server w…   104       
+redis/redis-stack          redis-stack installs a Redis server with add…   164       
+redis/redisinsight         Redis Insight - our best official GUI for Re…   55        
+

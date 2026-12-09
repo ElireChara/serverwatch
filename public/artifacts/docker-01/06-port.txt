@@ -1,0 +1,3 @@
+$ docker run -d --name redisHostPort -p 6379:6379 redis
+ceb72fc4b1e0bc4aa162d168b792cd156adb4af0d5a0c81af4c0e4370cc7bfda
+

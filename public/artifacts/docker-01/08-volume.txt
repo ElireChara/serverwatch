@@ -1,0 +1,3 @@
+$ docker run -d --name redisMapped -v /opt/docker/data/redis:/data redis
+f79ea476a610c9aa526f53be9ea52b6a2589b89056ffb16016449a96a9ae741a
+

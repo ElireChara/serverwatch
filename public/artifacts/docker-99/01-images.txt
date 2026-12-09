@@ -1,0 +1,20 @@
+$ docker images
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+IMAGE                                 ID             DISK USAGE   CONTENT SIZE   EXTRA
+alpine:latest                         694479177966       13.1MB         3.96MB        
+busybox:latest                        a46257e06c82       6.81MB         2.23MB   U    
+my-nginx-image:latest                 6e7bc3c93a2c       76.6MB         16.8MB   U    
+my-nodejs-app:latest                  ed34b9b1524f        141MB         29.5MB   U    
+nginx:1.11-alpine                     5aadb68304a3       76.5MB         16.8MB        
+nginx:alpine                          7fc0fb4af7bf        103MB         29.7MB        
+node:10-alpine                        dc98dac24efd        128MB         27.4MB        
+nopassword:latest                     56c5e1bacc51         13MB         3.87MB        
+password:latest                       e185d96d5f12        118MB         3.97MB        
+redis:latest                          388ac71aef24        259MB         70.2MB   U    
+serverwatch/data-container:imported   973ccae6ae07        6.9MB          2.3MB        
+serverwatch/onbuild-app:latest        89a6d2e7cba1        141MB         29.5MB   U    
+serverwatch/onbuild-base:latest       1f9a0015b121        128MB         27.4MB        
+serverwatch:latest                    acfe5e017816       97.6MB         31.8MB   U    
+ubuntu:latest                         a8417def3fc3        163MB         45.9MB        
+webserver-image:v1                    422f9c895652        102MB         28.8MB   U    
+

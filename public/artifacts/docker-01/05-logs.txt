@@ -1,0 +1,22 @@
+$ docker logs redis1 | head -20
+Starting Redis Server
+1:C 09 Dec 2026 03:19:48.574 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1:C 09 Dec 2026 03:19:48.575 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 09 Dec 2026 03:19:48.575 * Redis version=8.12.2, bits=64, commit=00000000, modified=1, pid=1, just started
+1:C 09 Dec 2026 03:19:48.575 * Configuration loaded
+1:M 09 Dec 2026 03:19:48.575 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1:M 09 Dec 2026 03:19:48.607 * monotonic clock: X86 TSC @ 3295 ticks/us
+1:M 09 Dec 2026 03:19:48.608 * Running mode=standalone, port=6379.
+1:M 09 Dec 2026 03:19:48.609 * <bf> RedisBloom version 8.12.0 (Git=unknown)
+1:M 09 Dec 2026 03:19:48.609 * <bf> Registering configuration options: [
+1:M 09 Dec 2026 03:19:48.609 * <bf> 	{ bf-error-rate       :      0.01 }
+1:M 09 Dec 2026 03:19:48.609 * <bf> 	{ bf-initial-size     :       100 }
+1:M 09 Dec 2026 03:19:48.609 * <bf> 	{ bf-expansion-factor :         2 }
+1:M 09 Dec 2026 03:19:48.609 * <bf> 	{ cf-bucket-size      :         2 }
+1:M 09 Dec 2026 03:19:48.609 * <bf> 	{ cf-initial-size     :      1024 }
+1:M 09 Dec 2026 03:19:48.609 * <bf> 	{ cf-max-iterations   :        20 }
+1:M 09 Dec 2026 03:19:48.609 * <bf> 	{ cf-expansion-factor :         1 }
+1:M 09 Dec 2026 03:19:48.609 * <bf> 	{ cf-max-expansions   :        32 }
+1:M 09 Dec 2026 03:19:48.609 * <bf> ]
+1:M 09 Dec 2026 03:19:48.609 * Module 'bf' loaded from /usr/local/lib/redis/modules//redisbloom.so
+

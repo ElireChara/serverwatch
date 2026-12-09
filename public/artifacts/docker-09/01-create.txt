@@ -1,0 +1,3 @@
+$ docker network create backend-network
+Error response from daemon: network with name backend-network already exists
+

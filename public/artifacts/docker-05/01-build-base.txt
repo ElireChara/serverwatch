@@ -1,0 +1,29 @@
+$ docker build -t serverwatch/onbuild-base:latest .
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  2.048kB
+Step 1/7 : FROM node:10-alpine
+ ---> dc98dac24efd
+Step 2/7 : RUN mkdir -p /usr/src/app
+ ---> Using cache
+ ---> 0dbbe0667a20
+Step 3/7 : WORKDIR /usr/src/app
+ ---> Using cache
+ ---> 9ad076487d35
+Step 4/7 : ONBUILD COPY package.json /usr/src/app/
+ ---> Using cache
+ ---> 61e6dd797c35
+Step 5/7 : ONBUILD RUN npm install
+ ---> Using cache
+ ---> b04b6848b924
+Step 6/7 : ONBUILD COPY . /usr/src/app
+ ---> Using cache
+ ---> 069aee8821a5
+Step 7/7 : CMD ["npm", "start"]
+ ---> Using cache
+ ---> 1f9a0015b121
+Successfully built 1f9a0015b121
+Successfully tagged serverwatch/onbuild-base:latest
+

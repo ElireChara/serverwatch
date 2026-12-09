@@ -1,0 +1,4 @@
+$ docker run --rm ubuntu ps aux | head -8
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1 33.3  0.0   6752  3832 ?        Rs   03:19   0:00 ps aux
+

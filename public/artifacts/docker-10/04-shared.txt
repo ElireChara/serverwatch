@@ -1,0 +1,6 @@
+$ docker run --rm --volumes-from r1 ubuntu ls -la /data
+total 12
+drwxrwxr-x 3 999  ubuntu 4096 Dec  9 03:17 .
+drwxr-xr-x 1 root root   4096 Dec  9 03:20 ..
+drwx------ 2 999  999    4096 Dec  9 03:17 appendonlydir
+

@@ -1,0 +1,4 @@
+passwords.txt
+big-temp-file.img
+.git
+node_modules

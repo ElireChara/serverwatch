@@ -1,0 +1,7 @@
+$ docker images | grep -E 'onbuild|node' | head -6
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+my-nodejs-app:latest                  ed34b9b1524f        141MB         29.5MB   U    
+node:10-alpine                        dc98dac24efd        128MB         27.4MB        
+serverwatch/onbuild-app:latest        89a6d2e7cba1        141MB         29.5MB   U    
+serverwatch/onbuild-base:latest       1f9a0015b121        128MB         27.4MB        
+

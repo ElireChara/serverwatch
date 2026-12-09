@@ -1,0 +1,13 @@
+$ docker build -t webserver-image:v1 .
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  3.072kB
+Step 1/2 : FROM nginx:alpine
+ ---> 7fc0fb4af7bf
+Step 2/2 : COPY . /usr/share/nginx/html
+ ---> 422f9c895652
+Successfully built 422f9c895652
+Successfully tagged webserver-image:v1
+

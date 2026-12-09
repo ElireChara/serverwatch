@@ -1,0 +1,2 @@
+$ sleep 3; curl -s http://localhost:8084
+ServerWatch Node.js app. NODE_ENV=development

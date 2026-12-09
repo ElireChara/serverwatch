@@ -1,0 +1,3 @@
+$ docker run -d --name web02 -p 8082:80 webserver-image:v1
+0733f9028cedbb8861382223dab69eff0de0fade2b57ab4b90aba81e75ca8ddb
+

@@ -1,0 +1,7 @@
+$ docker logs nodeapp | head -10
+
+> serverwatch-node@1.0.0 start /src/app
+> node server.js
+
+listening on 3000
+

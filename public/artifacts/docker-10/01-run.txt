@@ -1,0 +1,3 @@
+$ docker run -v /home/labstudent/labs/redis-data:/data --name r1 -d redis redis-server --appendonly yes
+7fe72906180f7bcd7d3ba9ea0e0f8809b534177b528cb7f8593b365078d72565
+

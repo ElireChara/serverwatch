@@ -1,0 +1,4 @@
+$ docker inspect redisMapped --format '{{range .Mounts}}{{.Source}} -> {{.Destination}}{{println}}{{end}}'
+/opt/docker/data/redis -> /data
+
+

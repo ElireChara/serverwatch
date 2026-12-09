@@ -1,0 +1,3 @@
+$ docker network disconnect frontend-network redis-net && echo disconnected
+disconnected
+

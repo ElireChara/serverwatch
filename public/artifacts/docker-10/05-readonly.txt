@@ -1,0 +1,3 @@
+$ docker run --rm -v /home/labstudent/labs/redis-data:/data:ro ubuntu sh -c 'echo test > /data/x'
+sh: 1: cannot create /data/x: Read-only file system
+

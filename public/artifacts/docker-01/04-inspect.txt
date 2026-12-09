@@ -1,0 +1,4 @@
+$ docker inspect redis1 --format 'status={{.State.Status}} ip={{.NetworkSettings.IPAddress}} image={{.Config.Image}}'
+
+template parsing error: template: :1:46: executing "" at <.NetworkSettings.IPAddress>: map has no entry for key "IPAddress"
+

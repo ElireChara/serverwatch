@@ -1,0 +1,5 @@
+$ sleep 2; curl -s http://localhost:8082
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>ServerWatch lab02</title></head>
+<body><h1>ServerWatch: HTML page inside nginx container</h1><p>Docker lab 02</p></body></html>
+

@@ -1,0 +1,7 @@
+$ sleep 2; curl -sI http://localhost:8083 | head -5
+HTTP/1.1 200 OK
+Server: nginx/1.11.13
+Date: Wed, 09 Dec 2026 03:19:55 GMT
+Content-Type: text/html
+Content-Length: 137
+

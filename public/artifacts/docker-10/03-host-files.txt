@@ -1,0 +1,6 @@
+$ ls -la /home/labstudent/labs/redis-data
+total 12
+drwxrwxr-x  3 vboxadd    labstudent      4096 Dec  9 03:17 .
+drwxrwxr-x 10 labstudent labstudent      4096 Dec  9 03:20 ..
+drwx------  2 vboxadd    systemd-journal 4096 Dec  9 03:17 appendonlydir
+

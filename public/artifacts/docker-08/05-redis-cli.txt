@@ -1,0 +1,3 @@
+$ docker run --rm -i --link redis-server:redis redis redis-cli -h redis ping
+PONG
+
