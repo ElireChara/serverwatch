@@ -1,0 +1,7 @@
+$ docker service ps web --no-trunc | head -n 10
+ID                          NAME        IMAGE                     NODE          DESIRED STATE   CURRENT STATE            ERROR                         PORTS
+frfktlwgpsf0o5ef5f7t3h2a1   web.1       serverwatch/pyredis:1.0   ubuntu-labs   Running         Running 51 seconds ago                                 
+1tbchccjyxi075jhu4ss5gweo   web.2       serverwatch/pyredis:1.0   ubuntu-labs   Running         Running 14 seconds ago                                 
+3bgngci3u3hwx5j95zgefeyvy    \_ web.2   serverwatch/pyredis:1.0   ubuntu-labs   Shutdown        Failed 20 seconds ago    "task: non-zero exit (137)"   
+z0b65ncgj8bic49e3x22yeq2v   web.3       serverwatch/pyredis:1.0   ubuntu-labs   Running         Running 51 seconds ago                                 
+

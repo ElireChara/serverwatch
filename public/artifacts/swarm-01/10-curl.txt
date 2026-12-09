@@ -1,0 +1,5 @@
+$ bash ~/check_web.sh
+host=bc9729ee3f56 redis=:1
+host=105fb619a4f0 redis=:2
+host=526f28721d3e redis=:3
+

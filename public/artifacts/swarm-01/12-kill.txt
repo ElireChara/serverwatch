@@ -1,0 +1,4 @@
+$ docker kill bc9729ee3f56 && echo killed bc9729ee3f56
+bc9729ee3f56
+killed bc9729ee3f56
+

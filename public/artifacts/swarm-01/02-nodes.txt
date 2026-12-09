@@ -1,0 +1,4 @@
+$ docker node ls
+ID                            HOSTNAME      STATUS    AVAILABILITY   MANAGER STATUS   ENGINE VERSION
+1dvlf27bs5ocndrteqk722zss *   ubuntu-labs   Ready     Active         Leader           29.1.3
+

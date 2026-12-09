@@ -1,0 +1,6 @@
+$ docker ps --filter name=web --format '{{.ID}} {{.Names}} {{.Status}}'
+bc9729ee3f56 web.2.3bgngci3u3hwx5j95zgefeyvy Up 32 seconds
+105fb619a4f0 web.1.frfktlwgpsf0o5ef5f7t3h2a1 Up 32 seconds
+526f28721d3e web.3.z0b65ncgj8bic49e3x22yeq2v Up 32 seconds
+0733f9028ced web02 Up 3 hours
+

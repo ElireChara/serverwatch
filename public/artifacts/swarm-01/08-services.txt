@@ -1,0 +1,5 @@
+$ docker service ls
+ID             NAME      MODE         REPLICAS   IMAGE                     PORTS
+n1yxbzadlmwm   redis     replicated   1/1        redis:latest              
+lmr9uhledoux   web       replicated   3/3        serverwatch/pyredis:1.0   *:8090->5000/tcp
+

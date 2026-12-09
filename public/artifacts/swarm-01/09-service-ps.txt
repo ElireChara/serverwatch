@@ -1,0 +1,6 @@
+$ docker service ps web --no-trunc
+ID                          NAME      IMAGE                     NODE          DESIRED STATE   CURRENT STATE            ERROR     PORTS
+frfktlwgpsf0o5ef5f7t3h2a1   web.1     serverwatch/pyredis:1.0   ubuntu-labs   Running         Running 30 seconds ago             
+3bgngci3u3hwx5j95zgefeyvy   web.2     serverwatch/pyredis:1.0   ubuntu-labs   Running         Running 30 seconds ago             
+z0b65ncgj8bic49e3x22yeq2v   web.3     serverwatch/pyredis:1.0   ubuntu-labs   Running         Running 30 seconds ago             
+

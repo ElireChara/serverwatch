@@ -1,0 +1,9 @@
+$ docker swarm init --advertise-addr 10.0.2.15
+Swarm initialized: current node (1dvlf27bs5ocndrteqk722zss) is now a manager.
+
+To add a worker to this swarm, run the following command:
+
+    docker swarm join --token SWMTKN-1-5v2fuuxd5g19irpkdjgeub5zwb5yx9mb2935qz14ze7yb9sid2-b5us5p2xdaafsebv5luqa2yyf 10.0.2.15:2377
+
+To add a manager to this swarm, run 'docker swarm join-token manager' and follow the instructions.
+

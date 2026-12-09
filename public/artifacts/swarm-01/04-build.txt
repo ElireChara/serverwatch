@@ -1,0 +1,23 @@
+$ docker build -t serverwatch/pyredis:1.0 .
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  3.584kB
+Step 1/5 : FROM python:3.11-slim
+ ---> 7032841967d0
+Step 2/5 : WORKDIR /app
+ ---> Using cache
+ ---> 79098b0e4b16
+Step 3/5 : COPY app.py /app/app.py
+ ---> Using cache
+ ---> 1afaaa0a0d47
+Step 4/5 : EXPOSE 5000
+ ---> Using cache
+ ---> a67a8e0ba43a
+Step 5/5 : CMD ["python", "app.py"]
+ ---> Using cache
+ ---> f10f8d77c023
+Successfully built f10f8d77c023
+Successfully tagged serverwatch/pyredis:1.0
+

@@ -1,0 +1,4 @@
+$ docker node update --label-add role=db $(docker node ls -q) && docker node inspect self --format '{{json .Spec.Labels}}'
+1dvlf27bs5ocndrteqk722zss
+{"role":"db"}
+

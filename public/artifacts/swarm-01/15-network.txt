@@ -1,0 +1,3 @@
+$ docker network ls | grep -E 'NET|NET' || docker network ls
+NETWORK ID     NAME                  DRIVER    SCOPE
+
