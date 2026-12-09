@@ -1,0 +1,12 @@
+$ curl -sI http://127.0.0.1/
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 09 Dec 2026 07:33:32 GMT
+Content-Type: text/html
+Content-Length: 615
+Last-Modified: Wed, 09 Dec 2026 07:23:12 GMT
+Connection: keep-alive
+ETag: "6b1901e0-267"
+Accept-Ranges: bytes
+
+

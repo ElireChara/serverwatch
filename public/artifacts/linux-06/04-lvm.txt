@@ -1,0 +1,14 @@
+$ sudo pvs; sudo vgs; sudo lvs; df -h /mnt/lvm
+  PV         VG    Fmt  Attr PSize  PFree 
+  /dev/loop4 labvg lvm2 a--  60.00m     0 
+  /dev/loop5 labvg lvm2 a--  60.00m 24.00m
+  /dev/loop6       lvm2 ---  64.00m 64.00m
+  /dev/loop7       lvm2 ---  64.00m 64.00m
+  VG    #PV #LV #SN Attr   VSize   VFree 
+  labvg   2   2   1 wz--n- 120.00m 24.00m
+  LV      VG    Attr       LSize  Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lablv   labvg owi-aos--- 80.00m                                                    
+  labsnap labvg swi-a-s--- 16.00m      lablv  26.05                                  
+Filesystem               Size  Used Avail Use% Mounted on
+/dev/mapper/labvg-lablv   71M   28K   66M   1% /mnt/lvm
+

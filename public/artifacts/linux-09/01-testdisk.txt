@@ -1,0 +1,12 @@
+$ testdisk /version 2>&1 | head -2; testdisk /list recover.img 2>&1 | head -8
+TestDisk 7.1, Data Recovery Utility, July 2019
+Christophe GRENIER <grenier@cgsecurity.org>
+TestDisk 7.1, Data Recovery Utility, July 2019
+Christophe GRENIER <grenier@cgsecurity.org>
+https://www.cgsecurity.org
+Please wait...
+Disk recover.img - 33 MB / 32 MiB - CHS 5 255 63
+Sector size:512
+
+
+

@@ -1,0 +1,8 @@
+foremost exit: 0
+recovered files:
+recovered/jpg/00012392.jpg
+recovered/jpg/00012400.jpg
+recovered/jpg/00012408.jpg
+recovered/audit.txt
+count:
+4

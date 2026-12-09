@@ -1,0 +1,3 @@
+$ ls -l shared/sit_file
+ls: cannot access 'shared/sit_file': Permission denied
+

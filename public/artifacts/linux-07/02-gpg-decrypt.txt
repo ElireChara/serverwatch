@@ -1,0 +1,3 @@
+$ gpg --batch --yes --passphrase testpass --decrypt plain.txt.gpg 2>/dev/null
+secret text for gpg
+

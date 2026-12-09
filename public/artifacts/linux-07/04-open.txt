@@ -1,0 +1,18 @@
+$ ls -la /mnt/crypt; sudo cryptsetup status labcrypt
+total 28
+drwxr-xr-x 3 root root  4096 Dec  9 07:33 .
+drwxr-xr-x 7 root root  4096 Dec  9 07:23 ..
+drwx------ 2 root root 16384 Dec  9 07:33 lost+found
+-rw-r--r-- 1 root root    15 Dec  9 07:33 secret.txt
+/dev/mapper/labcrypt is active and is in use.
+  type:    LUKS2
+  cipher:  aes-xts-plain64
+  keysize: 512 bits
+  key location: keyring
+  device:  /dev/loop8
+  loop:    /home/labstudent/labs/linux/07/container.img
+  sector size:  4096
+  offset:  32768 sectors
+  size:    32768 sectors
+  mode:    read/write
+

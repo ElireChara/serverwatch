@@ -1,0 +1,6 @@
+$ bash -c ln -s text link_soft && ln text link_hard && ls -li
+total 0
+393445 -rw-rw-r-- 2 labstudent labstudent 0 Dec  9 07:32 link_hard
+393448 lrwxrwxrwx 1 labstudent labstudent 4 Dec  9 07:32 link_soft -> text
+393445 -rw-rw-r-- 2 labstudent labstudent 0 Dec  9 07:32 text
+

@@ -1,0 +1,3 @@
+$ umask 077; touch secret.txt; ls -l secret.txt
+-rw------- 1 labstudent labstudent 0 Dec  9 07:32 secret.txt
+

@@ -1,0 +1,3 @@
+$ sudo blkid /dev/loop0p1
+/dev/loop0p1: UUID="f458b616-3d70-42a2-b53c-8c1a7e37b898" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="b8afb09e-01"
+

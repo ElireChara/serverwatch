@@ -1,0 +1,11 @@
+$ sudo fdisk -l /dev/loop0
+Disk /dev/loop0: 64 MiB, 67108864 bytes, 131072 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0xb8afb09e
+
+Device       Boot Start   End Sectors Size Id Type
+/dev/loop0p1       2048 67583   65536  32M 83 Linux
+

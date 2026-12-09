@@ -1,0 +1,5 @@
+$ sudo lvs
+  LV      VG    Attr       LSize  Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lablv   labvg owi-aos--- 80.00m                                                    
+  labsnap labvg swi-a-s--- 16.00m      lablv  26.05                                  
+

@@ -1,0 +1,4 @@
+$ id sit 2>&1 || echo 'пользователь sit удалён'
+id: ‘sit’: no such user
+пользователь sit удалён
+

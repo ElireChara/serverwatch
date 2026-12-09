@@ -1,0 +1,6 @@
+$ ls -la
+total 8
+drwxrwxr-x 2 labstudent labstudent 4096 Dec  9 07:32 .
+drwxrwxr-x 3 labstudent labstudent 4096 Dec  9 07:32 ..
+-rw-rw-r-- 1 labstudent labstudent    0 Dec  9 07:32 text
+

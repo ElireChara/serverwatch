@@ -1,0 +1,3 @@
+$ sudo losetup -a | grep disk1
+/dev/loop0: [2050]:393448 (/home/labstudent/labs/linux/02/disk1.img)
+

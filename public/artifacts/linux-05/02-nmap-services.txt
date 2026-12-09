@@ -1,0 +1,14 @@
+$ nmap -sV -p 22,80,8091 127.0.0.1
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-09 07:32 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00017s latency).
+
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+80/tcp   open  http    nginx 1.24.0 (Ubuntu)
+8091/tcp open  http    Apache httpd 2.4.71 ((Debian))
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 17.06 seconds
+

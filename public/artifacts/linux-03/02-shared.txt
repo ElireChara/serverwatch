@@ -1,0 +1,3 @@
+$ ls -la shared
+ls: cannot open directory 'shared': Permission denied
+

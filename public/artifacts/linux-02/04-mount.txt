@@ -1,0 +1,9 @@
+$ bash -c ls -la /mnt/lab2; df -h /mnt/lab2
+total 28
+drwxr-xr-x 3 root root  4096 Dec  9 07:32 .
+drwxr-xr-x 7 root root  4096 Dec  9 07:23 ..
+-rw-r--r-- 1 root root    13 Dec  9 07:32 file.txt
+drwx------ 2 root root 16384 Dec  9 07:32 lost+found
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/loop0p1     26M   28K   24M   1% /mnt/lab2
+

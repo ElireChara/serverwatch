@@ -1,0 +1,5 @@
+$ bash -c rm -f copy.txt link_soft link_hard text.SIT && ls -la
+total 8
+drwxrwxr-x 2 labstudent labstudent 4096 Dec  9 07:32 .
+drwxrwxr-x 3 labstudent labstudent 4096 Dec  9 07:32 ..
+

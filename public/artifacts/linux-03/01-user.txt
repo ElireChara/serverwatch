@@ -1,0 +1,3 @@
+$ id sit
+uid=1001(sit) gid=1001(sit) groups=1001(sit)
+
