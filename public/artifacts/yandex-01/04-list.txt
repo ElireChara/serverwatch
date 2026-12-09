@@ -1,0 +1,3 @@
+Содержимое /ServerWatch:
+  file         hello-from-dashboard.txt                 56
+  file         serverwatch-lab.txt                      86

@@ -1,0 +1,3 @@
+PUT /ServerWatch/serverwatch-lab.txt
+Статус: 201
+Размер: 86 байт
